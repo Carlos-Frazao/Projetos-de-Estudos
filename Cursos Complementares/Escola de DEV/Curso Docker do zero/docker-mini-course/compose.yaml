@@ -1,0 +1,7 @@
+name: contador
+
+services:
+  site:
+    build: .
+    ports:
+      - "8080:8000"
